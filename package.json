@@ -1,0 +1,14 @@
+{
+  "name": "healthcare-directory",
+  "version": "1.0.0",
+  "description": "Healthcare Directory & Classified Platform - Healthcare Directory & Classified Platform",
+  "scripts": {
+    "install-all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "build": "npm run build --prefix frontend",
+    "start": "npm start --prefix backend"
+  },
+  "keywords": ["healthcare", "directory", "doctors", "classifieds"],
+  "author": "Demo Project",
+  "license": "ISC"
+}
